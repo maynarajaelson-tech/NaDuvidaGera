@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview das Melhorias Visuais - Estatísticas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .preview-container { max-width: 1400px; margin: 0 auto; padding: 40px 20px; }
+        .preview-title { text-align: center; color: white; margin-bottom: 40px; }
+        .preview-title h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .preview-title p { font-size: 1.2rem; opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <div class="preview-container">
+        <div class="preview-title">
+            <h1>🎨 Preview das Melhorias Visuais</h1>
+            <p>Seção de Estatísticas do EuroMilhões - Designs Modernizados</p>
+        </div>
+
+        <!-- Seção Estatísticas -->
+        <section id="estatisticas" class="section statistics">
+            <div class="container">
+                <h2 class="section-title">Estatísticas do EuroMilhões</h2>
+                <p class="section-subtitle">Baseado nos últimos 100 sorteios (dados atualizados automaticamente)</p>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3><i class="fas fa-fire"></i> Números Quentes</h3>
+                        <p>Os 5 números que mais apareceram recentemente</p>
+                        <div class="stat-numbers">
+                            <div class="stat-number">12</div>
+                            <div class="stat-number">23</div>
+                            <div class="stat-number">31</div>
+                            <div class="stat-number">45</div>
+                            <div class="stat-number">48</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-clock"></i> Números Atrasados</h3>
+                        <p>Os 5 números que não aparecem há mais tempo</p>
+                        <div class="stat-numbers cold-numbers">
+                            <div class="stat-number">7</div>
+                            <div class="stat-number">18</div>
+                            <div class="stat-number">29</div>
+                            <div class="stat-number">36</div>
+                            <div class="stat-number">41</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-star"></i> Estrelas Quentes</h3>
+                        <p>As 2 estrelas que mais apareceram recentemente</p>
+                        <div class="stat-numbers hot-stars">
+                            <div class="stat-number">5</div>
+                            <div class="stat-number">11</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-history"></i> Estrelas Atrasadas</h3>
+                        <p>As 2 estrelas que não aparecem há mais tempo</p>
+                        <div class="stat-numbers cold-stars">
+                            <div class="stat-number">2</div>
+                            <div class="stat-number">8</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gráfico de Estatísticas -->
+                <div class="chart-container">
+                    <h3>Distribuição de Frequência dos Números</h3>
+                    <div class="chart-placeholder">
+                        <p style="text-align: center; color: #999; margin-top: 180px;">
+                            📊 Gráfico interativo mostrando a frequência de cada número (1-50)
+                        </p>
+                    </div>
+                    <p class="chart-note">Cada barra representa a frequência de um número</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Simular dados em tempo real
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('✅ Preview de Estatísticas Carregado');
+            console.log('🎨 Visite a seção Estatísticas para ver as melhorias:');
+            console.log('   - Cards com gradientes modernos');
+            console.log('   - Ícones em círculos coloridos');
+            console.log('   - Animações ao fazer hover');
+            console.log('   - Responsividade perfeita em todos os tamanhos');
+        });
+    </script>
+</body>
+</html>

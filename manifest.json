@@ -1,0 +1,28 @@
+{
+  "name": "Na Dúvida Gera!",
+  "short_name": "NaduVidaGera",
+  "description": "Gerador de números para o EuroMilhões baseado em estatísticas históricas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2e7d32",
+  "theme_color": "#2e7d32",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/fallback-image.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/fallback-image.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["entertainment", "games", "utilities"],
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "prefer_related_applications": false
+}

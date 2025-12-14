@@ -1,0 +1,15 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+
+# Env
+.env
+
+# VSCode
+.vscode/

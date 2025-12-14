@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Na Dúvida Gera! - Gerador de Números EuroMilhões</title>
+    <meta name="description" content="Gerador de números para o EuroMilhões baseado em estatísticas históricas e aleatoriedade ponderada. Não garantimos ganhos - jogue com responsabilidade.">
+    <meta name="keywords" content="EuroMilhões, gerador números, lotaria, estatísticas, números quentes, números atrasados">
+    <meta name="author" content="Na Dúvida Gera">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://naduvidagera.com/">
+    <meta property="og:title" content="Na Dúvida Gera! - Gerador de Números EuroMilhões">
+    <meta property="og:description" content="Gere suas combinações para o EuroMilhões com base em estatísticas históricas">
+    <meta property="og:image" content="assets/trevo-da-sorte.svg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://naduvidagera.com/">
+    <meta property="twitter:title" content="Na Dúvida Gera! - Gerador de Números EuroMilhões">
+    <meta property="twitter:description" content="Gere suas combinações para o EuroMilhões com base em estatísticas históricas">
+    <meta property="twitter:image" content="assets/trevo-da-sorte.svg">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2e7d32">
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="styles.css">
+    
+        <!-- Google AdSense (script básico) - Substitua 'ca-pub-XXXXXXXX' pelo seu ID -->
+        <!--
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX"
+            crossorigin="anonymous"></script>
+        -->
+    
+    <!-- Schema Markup para SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Na Dúvida Gera!",
+      "description": "Gerador de números para o EuroMilhões baseado em estatísticas históricas",
+      "url": "https://naduvidagera.com",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web",
+      "author": {
+        "@type": "Organization",
+        "name": "Na Dúvida Gera"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Anúncio Topo (placeholder AdSense comentado) -->
+    <!--
+    Exemplo AdSense - Top Banner
+    Substitua data-ad-client e data-ad-slot pelos seus valores.
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX" crossorigin="anonymous"></script>
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXX"
+         data-ad-slot="1234567890"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+    -->
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo">
+                    <i class="fas fa-clover logo-icon"></i>
+                    <h1>Na Dúvida, <span class="highlight">Gera!</span></h1>
+                </div>
+                <p class="tagline">Gerador de números para o EuroMilhões</p>
+            </div>
+            
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="#gerador"><i class="fas fa-dice"></i> Gerador</a></li>
+                    <li><a href="#estatisticas"><i class="fas fa-chart-bar"></i> Estatísticas</a></li>
+                    <li><a href="#como-funciona"><i class="fas fa-info-circle"></i> Como Funciona</a></li>
+                    <li><a href="#termos"><i class="fas fa-file-contract"></i> Termos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <!-- Seção Home -->
+        <section id="home" class="section hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Gere seus números para o <span class="highlight">EuroMilhões</span></h2>
+                    <p class="hero-description">Utilize nosso algoritmo inteligente baseado em estatísticas históricas e seleção aleatória ponderada para criar suas combinações.</p>
+                    
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Baseado em Estatísticas</h3>
+                            <p>Analisamos frequência e atrasos dos números</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-balance-scale"></i>
+                            <h3>Perfis Personalizados</h3>
+                            <p>Escolha entre quentes, atrasados ou equilibrados</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h3>100% Responsivo</h3>
+                            <p>Funciona perfeitamente em qualquer dispositivo</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#gerador" class="btn-primary">Começar a Gerar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Imagem aleatória de trevo -->
+                <div class="hero-image">
+                    <div class="clover-container" id="random-clover">
+                        <!-- Imagem de trevo será carregada via JavaScript -->
+                    </div>
+                    <p class="image-caption">Trevo da sorte gerado aleatoriamente</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anúncio entre seções (placeholder AdSense comentado) -->
+        <!--
+        Exemplo AdSense - Banner entre seções
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXX"
+             data-ad-slot="2345678901"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        -->
+
+        <!-- Seção Gerador -->
+        <section id="gerador" class="section generator">
+            <div class="container">
+                <h2 class="section-title">Gerador de Jogos</h2>
+                <p class="section-subtitle">Escolha seu perfil e gere uma combinação para o EuroMilhões</p>
+                
+                <!-- Disclaimer Importante -->
+                <div class="disclaimer">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p><strong>IMPORTANTE:</strong> Esta aplicação não garante ganhos. Os jogos são gerados com base em estatísticas históricas e seleção aleatória ponderada. Jogue com responsabilidade.</p>
+                </div>
+                
+                <!-- Termos de Aceitação -->
+                <div class="terms-acceptance">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="accept-terms">
+                        <span class="checkmark"></span>
+                        Li e aceito os <a href="#termos" class="terms-link">Termos de Uso</a> e compreendo que este aplicativo é apenas para entretenimento e não garante ganhos na loteria.
+                    </label>
+                </div>
+                
+                <!-- Seleção de Perfil -->
+                <div class="profile-selection">
+                    <h3>Escolha seu perfil de jogo:</h3>
+                    <div class="profiles">
+                        <button class="profile-btn active" data-profile="hot">
+                            <i class="fas fa-fire"></i>
+                            <span>Quentes</span>
+                            <p>Números mais frequentes</p>
+                        </button>
+                        <button class="profile-btn" data-profile="cold">
+                            <i class="fas fa-clock"></i>
+                            <span>Atrasados</span>
+                            <p>Números que não saem há tempo</p>
+                        </button>
+                        <button class="profile-btn" data-profile="balanced">
+                            <i class="fas fa-balance-scale"></i>
+                            <span>Equilibrados</span>
+                            <p>Combinação equilibrada</p>
+                        </button>
+                        <button class="profile-btn" data-profile="random">
+                            <i class="fas fa-dice"></i>
+                            <span>Aleatório</span>
+                            <p>Completamente aleatório</p>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Botão Gerar -->
+                <div class="generate-container">
+                    <button class="btn-generate" id="generate-btn" disabled>
+                        <i class="fas fa-magic"></i> Gerar Jogo
+                    </button>
+                    <p class="generate-hint">Você precisa aceitar os termos para gerar um jogo</p>
+                </div>
+                
+                <!-- Resultados -->
+                <div class="results-container">
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <p>Gerando sua combinação com base nas estatísticas...</p>
+                    </div>
+                    
+                    <div class="results" id="results">
+                        <!-- Resultados serão inseridos aqui via JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- Anúncio Inline (placeholder AdSense comentado) -->
+                <!--
+                Exemplo AdSense - Inline 300x250
+                <ins class="adsbygoogle"
+                     style="display:inline-block;width:300px;height:250px"
+                     data-ad-client="ca-pub-XXXXXXXX"
+                     data-ad-slot="3456789012"></ins>
+                <script>
+                    (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+                -->
+                
+                <!-- Próximo Sorteio -->
+                <div class="next-draw">
+                    <h3><i class="fas fa-calendar-alt"></i> Próximo Sorteio: <span id="next-draw-day">Sexta-feira</span></h3>
+                    <p>Lembre-se de verificar os prazos de apostas em sua região</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Estatísticas -->
+        <section id="estatisticas" class="section statistics">
+            <div class="container">
+                <h2 class="section-title">Estatísticas do EuroMilhões</h2>
+                <p class="section-subtitle">Baseado nos últimos 100 sorteios (dados atualizados automaticamente)</p>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3><i class="fas fa-fire"></i> Números Quentes</h3>
+                        <p>Os 5 números que mais apareceram recentemente</p>
+                        <div class="hot-numbers" id="hot-numbers">
+                            <!-- Gerado via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-clock"></i> Números Atrasados</h3>
+                        <p>Os 5 números que não aparecem há mais tempo</p>
+                        <div class="cold-numbers" id="cold-numbers">
+                            <!-- Gerado via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-star"></i> Estrelas Quentes</h3>
+                        <p>As 2 estrelas que mais apareceram recentemente</p>
+                        <div class="hot-stars" id="hot-stars">
+                            <!-- Gerado via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <h3><i class="fas fa-history"></i> Estrelas Atrasadas</h3>
+                        <p>As 2 estrelas que não aparecem há mais tempo</p>
+                        <div class="cold-stars" id="cold-stars">
+                            <!-- Gerado via JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gráfico de Estatísticas -->
+                <div class="chart-container">
+                    <h3>Distribuição de Frequência dos Números</h3>
+                    <div class="chart-placeholder">
+                        <canvas id="frequency-chart"></canvas>
+                    </div>
+                    <p class="chart-note">Gráfico interativo mostrando a frequência de cada número (1-50)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anúncio entre seções -->
+        <div class="ad-container ad-middle">
+            <div class="ad-placeholder" data-ad-size="728x90">
+                <span>PUBLICIDADE</span>
+                <p>Banner 728x90 - Espaço para Google AdSense</p>
+            </div>
+        </div>
+
+        <!-- Seção Como Funciona -->
+        <section id="como-funciona" class="section how-it-works">
+            <div class="container">
+                <h2 class="section-title">Como Funciona?</h2>
+                <p class="section-subtitle">Entenda nosso algoritmo de geração de números</p>
+                
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Coleta de Dados</h3>
+                        <p>Coletamos dados históricos dos sorteios do EuroMilhões para analisar padrões e tendências.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Análise Estatística</h3>
+                        <p>Calculamos a frequência de cada número, tempo desde a última aparição e recência.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Ponderação Inteligente</h3>
+                        <p>Dependendo do perfil escolhido, ponderamos os fatores de forma diferente para gerar combinações únicas.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Geração do Jogo</h3>
+                        <p>O algoritmo seleciona 5 números (1-50) e 2 estrelas (1-12) baseado na ponderação definida.</p>
+                    </div>
+                </div>
+                
+                <div class="algorithm-explanation">
+                    <h3>Transparência Total do Algoritmo</h3>
+                    <p>Nosso gerador utiliza três fatores principais para criar combinações:</p>
+                    <ul>
+                        <li><strong>Frequência Histórica (40%):</strong> Números que apareceram mais vezes nos últimos sorteios</li>
+                        <li><strong>Tempo de Atraso (40%):</strong> Números que não aparecem há mais tempo</li>
+                        <li><strong>Recência (20%):</strong> Números que apareceram nos sorteios mais recentes</li>
+                    </ul>
+                    <p>Esses pesos variam conforme o perfil escolhido pelo usuário.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Termos -->
+        <section id="termos" class="section terms">
+            <div class="container">
+                <h2 class="section-title">Termos de Uso e Política de Privacidade</h2>
+                
+                <div class="terms-content">
+                    <div class="term-section">
+                        <h3><i class="fas fa-exclamation-circle"></i> Aviso Legal Importante</h3>
+                        <p>Este aplicativo <strong>NÃO é afiliado, associado, autorizado, endossado por, ou de qualquer forma oficialmente conectado com a Santa Casa da Misericórdia, a Organização das Lotarias Europeias (OLE), ou qualquer entidade governamental relacionada ao EuroMilhões</strong>.</p>
+                        <p>O nome EuroMilhões e quaisquer marcas relacionadas são propriedade de seus respectivos donos.</p>
+                    </div>
+                    
+                    <div class="term-section">
+                        <h3><i class="fas fa-ban"></i> Sem Garantias de Ganhos</h3>
+                        <p><strong>ESTE APLICATIVO NÃO GARANTE GANHOS NA LOTERIA.</strong> Os jogos gerados são baseados em estatísticas históricas e seleção aleatória ponderada, mas a loteria é um jogo de acaso com probabilidades fixas.</p>
+                        <p>Ao usar este aplicativo, você reconhece e aceita que:</p>
+                        <ul>
+                            <li>Os resultados da loteria são completamente aleatórios e imprevisíveis</li>
+                            <li>Estatísticas históricas não garantem resultados futuros</li>
+                            <li>Você é inteiramente responsável por suas apostas e gastos</li>
+                            <li>O aplicativo é apenas para fins de entretenimento</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="term-section">
+                        <h3><i class="fas fa-user-shield"></i> Política de Privacidade</h3>
+                        <p>Nosso aplicativo <strong>NÃO coleta, armazena ou compartilha dados pessoais dos usuários</strong>. Todo o processamento é feito localmente no seu dispositivo.</p>
+                        <p>Não utilizamos cookies para rastreamento. Quaisquer dados de uso anônimos são apenas para melhorar a experiência do aplicativo.</p>
+                    </div>
+                    
+                    <div class="term-section">
+                        <h3><i class="fas fa-money-bill-alt"></i> Sobre Anúncios</h3>
+                        <p>Este aplicativo exibe anúncios para manter o serviço gratuito. Os anunciantes podem usar cookies ou tecnologias similares para personalizar anúncios. Você pode ajustar suas preferências de anúncios através das configurações do seu navegador.</p>
+                    </div>
+                    
+                    <div class="term-section">
+                        <h3><i class="fas fa-check-circle"></i> Aceitação dos Termos</h3>
+                        <p>Ao usar este aplicativo, você concorda com todos os termos e condições aqui descritos. Se não concordar, por favor, não utilize o aplicativo.</p>
+                        <p>Estes termos podem ser atualizados periodicamente. A data da última atualização é: <strong id="terms-date">15 de Dezembro, 2024</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Anúncio Rodapé (placeholder AdSense comentado) -->
+            <!--
+            Exemplo AdSense - Rodapé
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXX"
+                 data-ad-slot="4567890123"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            -->
+            
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <i class="fas fa-clover logo-icon"></i>
+                        <h2>Na Dúvida, <span class="highlight">Gera!</span></h2>
+                    </div>
+                    <p>Gerador de números para o EuroMilhões baseado em estatísticas</p>
+                    <p class="footer-disclaimer">Não garantimos ganhos. Jogue com responsabilidade.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#gerador"><i class="fas fa-chevron-right"></i> Gerador</a></li>
+                        <li><a href="#estatisticas"><i class="fas fa-chevron-right"></i> Estatísticas</a></li>
+                        <li><a href="#como-funciona"><i class="fas fa-chevron-right"></i> Como Funciona</a></li>
+                        <li><a href="#termos"><i class="fas fa-chevron-right"></i> Termos de Uso</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Siga-nos nas Redes Sociais</h3>
+                    <p>Conteúdo exclusivo, dicas e atualizações</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/naduvidagera" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://tiktok.com/@naduvidagera" target="_blank" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://facebook.com/naduvidagera" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/naduvidagera" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/naduvidagera" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://youtube.com/@naduvidagera" target="_blank" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                    <p class="social-handle">@naduvidagera em todas as plataformas</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Na Dúvida Gera!. Todos os direitos reservados.</p>
+                <p>Este site não é afiliado ao EuroMilhões ou a qualquer loteria oficial.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> para amantes de estatísticas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para termos -->
+    <div class="modal" id="terms-modal">
+        <div class="modal-content">
+            <h3><i class="fas fa-file-contract"></i> Termos de Uso</h3>
+            <div class="modal-text">
+                <p>Para usar o gerador de números, você deve aceitar que:</p>
+                <ul>
+                    <li>Este aplicativo não garante ganhos na loteria</li>
+                    <li>Os resultados são baseados em estatísticas históricas</li>
+                    <li>Você é responsável por jogar com moderação</li>
+                    <li>O aplicativo é apenas para entretenimento</li>
+                </ul>
+            </div>
+            <button class="btn-primary" id="accept-modal-btn">Aceitar e Continuar</button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
